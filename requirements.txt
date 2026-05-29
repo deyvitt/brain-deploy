@@ -1,0 +1,6 @@
+brain_sdk-1.0.0-py3-none-any.whl
+gradio
+transformers
+sentence-transformers
+torch
+numpy
